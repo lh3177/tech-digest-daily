@@ -92,14 +92,13 @@ class AISummarizer:
 - **source**: 来源平台（GitHub / Product Hunt / Hacker News / Dev.to）
 - **url**: 必须原样保留下方提供的原始 URL
 - **highlight**: 载体与标签，只能从以下选 1 个最贴切的：
-  `"📱 适合微信贴图"`、`"📝 适合公众号短文"`、`"🔥 高潜爆款"`、`"🎁 网盘拉新潜力"`、`"🌐 免费网页神器"`
+  "📱 适合微信贴图"、"📝 适合公众号短文"、"🔥 高潜爆款"、"🎁 网盘拉新潜力"、"🌐 免费网页神器"
 - **reason**: 用紧凑的 1 段中文写清 4 个要素（总计 90-140 字）：
-  `【定位】替代哪款收费/广告软件 + 普通人最爽的 1 个卖点；【门槛】开箱即用还是需简单配置；【劝退点】如实写 1 个潜在缺点（如纯英文/仅限电脑端/需网络环境）；【参考标题】给 1 个适合微信贴图首图的大字标题。`
+  【定位】替代哪款收费/广告软件 + 普通人最爽的 1 个卖点；【门槛】开箱即用还是需简单配置；【劝退点】如实写 1 个潜在缺点（如纯英文/仅限电脑端/需网络环境）；【参考标题】给 1 个适合微信贴图首图的大字标题。
 
 ### 输出格式
-请严格只输出下面格式的纯 JSON，不要添加任何多余解释：
+请直接输出合法的纯 JSON 对象，不要包含任何 Markdown 代码块标记或多余解释，结构如下：
 
-```json
 {{
   "summary": "今日选品结论...",
   "recommendations": [
@@ -112,3 +111,72 @@ class AISummarizer:
     }}
   ]
 }}
+"""
+        return prompt
+
+    def _format_source_items_with_score(self, result: SourceResult) -> str:
+        """格式化单个数据源的内容"""
+        source_names = {
+            SourceType.GITHUB: "GitHub Trending",
+            SourceType.HACKERNEWS: "Hacker News",
+            SourceType.PRODUCTHUNT: "Product Hunt",
+            SourceType.DEVTO: "Dev.to"
+        }
+
+        name = source_names.get(result.source, str(result.source))
+        lines = [f"### {name} ({len(result.items)} 条)"]
+
+        for i, item in enumerate(result.items[:20], 1):
+            title = item.title
+            desc = item.description_cn or item.description
+            desc = desc[:160] + "..." if len(desc) > 160 else desc
+            url = item.url
+
+            score_str = ""
+            if item.score:
+                if result.source == SourceType.GITHUB:
+                    stars_today = item.extra.get("stars_today", "")
+                    score_str = f"⭐ {item.score}"
+                    if stars_today:
+                        score_str += f" (今日 +{stars_today})"
+                elif result.source == SourceType.HACKERNEWS:
+                    score_str = f"🔺 {item.score} points"
+                elif result.source == SourceType.PRODUCTHUNT:
+                    score_str = f"⬆️ {item.score} votes"
+                elif result.source == SourceType.DEVTO:
+                    score_str = f"❤️ {item.score} reactions"
+
+            depth_info = ""
+            if item.readme_summary:
+                depth_info += f"\n   📖 README: {item.readme_summary[:180]}..."
+            if item.tech_stack:
+                depth_info += f"\n   🛠️ 技术栈: {', '.join(item.tech_stack[:5])}"
+
+            lines.append(f"{i}. **{title}** {score_str}")
+            lines.append(f"   {desc}")
+            lines.append(f"   链接: {url}")
+            if depth_info:
+                lines.append(depth_info)
+
+        return "\n".join(lines)
+
+
+def generate_ai_summary(
+    results: list[SourceResult],
+    username: Optional[str] = None,
+    llm_api_key: Optional[str] = None,
+    github_token: Optional[str] = None
+) -> AISummary:
+    """便捷函数：生成 AI 选品总结"""
+    llm_client = LLMClient(api_key=llm_api_key)
+
+    user_profile = None
+    if username:
+        try:
+            fetcher = GitHubProfileFetcher(token=github_token)
+            user_profile = fetcher.get_user_profile(username)
+        except Exception as e:
+            print(f"  ⚠️ 获取用户偏好失败: {e}")
+
+    summarizer = AISummarizer(llm_client)
+    return summarizer.generate_summary(results, user_profile)
