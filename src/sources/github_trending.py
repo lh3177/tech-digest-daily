@@ -1,7 +1,6 @@
 """
-GitHub 日常开源软件选品数据源
-面向普通用户：覆盖安卓 APP、Windows 软件、听歌/阅读/记账/效率工具
-自动校验 Releases 成品安装包，过滤纯程序员开发库与高危项目
+GitHub 14 类日常开源软件选品雷达（A/B 班每日自动轮换）
+面向普通用户：自动校验 Releases 成品安装包，过滤纯程序员开发库与高危项目
 """
 
 import hashlib
@@ -10,7 +9,7 @@ import os
 import re
 import sys
 import time
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from typing import Optional
 
 import requests
@@ -23,13 +22,13 @@ from translator import translate_to_chinese
 
 
 class GitHubTrendingSource(BaseSource):
-    """GitHub 消费级日常开源软件雷达（兼容原 GitHubTrendingSource 接口）"""
+    """GitHub 消费级日常开源软件雷达（A/B 班每日轮换，兼容原接口）"""
 
     SEARCH_API_URL = "https://api.github.com/search/repositories"
     RELEASE_API_URL = "https://api.github.com/repos/{full_name}/releases/latest"
 
-    # 6 大日常工具选品池（每个查询严格控制在 GitHub API 语法限制内）
-    CATEGORY_CONFIGS = [
+    # A 班（7 大品类）：偏移动日常、AI、美化、娱乐与生活习惯
+    GROUP_A_CATEGORIES = [
         {
             "label": "📱 安卓APP",
             "queries": [
@@ -37,17 +36,7 @@ class GitHubTrendingSource(BaseSource):
                 "topic:foss-android",
             ],
             "min_stars": 200,
-            "max_stars": 30000,
-            "days": 120,
-        },
-        {
-            "label": "💻 Windows软件",
-            "queries": [
-                "topic:windows-app",
-                "topic:desktop-app",
-            ],
-            "min_stars": 200,
-            "max_stars": 30000,
+            "max_stars": 35000,
             "days": 120,
         },
         {
@@ -57,17 +46,81 @@ class GitHubTrendingSource(BaseSource):
                 "(video OR audio) player (android OR windows)",
             ],
             "min_stars": 150,
-            "max_stars": 30000,
+            "max_stars": 35000,
             "days": 150,
+        },
+        {
+            "label": "🤖 免费AI工具",
+            "queries": [
+                "(ai OR llm) (desktop OR chat) (windows OR android)",
+                "(ocr OR whisper OR translate) (desktop OR windows)",
+            ],
+            "min_stars": 200,
+            "max_stars": 40000,
+            "days": 120,
+        },
+        {
+            "label": "🎨 桌面美化壁纸",
+            "queries": [
+                "(wallpaper OR widget OR launcher) (windows OR android)",
+                "(theme OR dock) (windows OR desktop)",
+            ],
+            "min_stars": 150,
+            "max_stars": 35000,
+            "days": 150,
+        },
+        {
+            "label": "🎮 游戏模拟器",
+            "queries": [
+                "(emulator OR retro) (android OR windows)",
+                "topic:game (android OR windows)",
+            ],
+            "min_stars": 200,
+            "max_stars": 35000,
+            "days": 150,
+        },
+        {
+            "label": "📂 文件互传清理",
+            "queries": [
+                "(file-transfer OR share OR cleaner) (android OR windows)",
+                "(disk OR duplicate OR sync) (windows OR android)",
+            ],
+            "min_stars": 150,
+            "max_stars": 35000,
+            "days": 150,
+        },
+        {
+            "label": "⏰ 习惯与健康",
+            "queries": [
+                "(habit OR pomodoro OR timer) (android OR windows)",
+                "(fitness OR calorie OR workout) (android OR flutter)",
+            ],
+            "min_stars": 80,
+            "max_stars": 30000,
+            "days": 180,
+        },
+    ]
+
+    # B 班（7 大品类）：偏电脑办公、阅读、记账、图文处理、学习与隐私安全
+    GROUP_B_CATEGORIES = [
+        {
+            "label": "💻 Windows软件",
+            "queries": [
+                "topic:windows-app",
+                "topic:desktop-app",
+            ],
+            "min_stars": 200,
+            "max_stars": 35000,
+            "days": 120,
         },
         {
             "label": "📖 阅读电子书",
             "queries": [
                 "(ebook OR epub OR manga) reader",
-                "(rss OR pdf) reader (android OR windows)",
+                "(rss OR news) reader (android OR windows)",
             ],
             "min_stars": 150,
-            "max_stars": 30000,
+            "max_stars": 35000,
             "days": 150,
         },
         {
@@ -87,12 +140,42 @@ class GitHubTrendingSource(BaseSource):
                 "(clipboard OR screenshot OR downloader) (windows OR android)",
             ],
             "min_stars": 250,
-            "max_stars": 30000,
+            "max_stars": 35000,
             "days": 120,
+        },
+        {
+            "label": "🖼️ 图片视频处理",
+            "queries": [
+                "(video-editor OR screen-recorder OR converter) (windows OR desktop)",
+                "(image OR photo) (editor OR compress) (windows OR android)",
+            ],
+            "min_stars": 150,
+            "max_stars": 35000,
+            "days": 150,
+        },
+        {
+            "label": "📄 PDF与学习",
+            "queries": [
+                "(pdf OR mindmap) (windows OR android)",
+                "(flashcard OR dictionary OR study) (android OR windows)",
+            ],
+            "min_stars": 120,
+            "max_stars": 35000,
+            "days": 150,
+        },
+        {
+            "label": "🔐 密码与隐私",
+            "queries": [
+                "(password-manager OR authenticator OR totp) (android OR windows)",
+                "(adblock OR privacy) (android OR windows)",
+            ],
+            "min_stars": 150,
+            "max_stars": 35000,
+            "days": 150,
         },
     ]
 
-    # 过滤纯程序员开发库与合规高危关键词（使用单词边界，避免误伤 client 等词）
+    # 过滤纯程序员开发库与合规高危关键词（保留支持插件的优质桌面工具）
     BLACKLIST_PATTERNS = [
         r"\bsdk\b",
         r"\bframework\b",
@@ -113,10 +196,10 @@ class GitHubTrendingSource(BaseSource):
         r"\bleetcode\b",
         r"\btutorial\b",
         r"\bcourse\b",
-        r"\bplugin\b",
         r"\bvscode\b",
         r"\bneovim\b",
         r"\bemacs\b",
+        r"\bwebpack\b",
         r"\bcrack\b",
         r"\bkeygen\b",
         r"\bpatcher\b",
@@ -128,7 +211,7 @@ class GitHubTrendingSource(BaseSource):
         r"\bhentai\b",
     ]
 
-    # 忽略的校验文件与非安装包后缀
+    # 忽略的校验文件与非面向普通用户的打包后缀
     IGNORE_ASSET_EXTS = (
         ".sha256", ".sha512", ".sha1", ".md5", ".sig", ".asc",
         ".txt", ".json", ".yml", ".yaml", ".blockmap", ".zsync",
@@ -140,7 +223,7 @@ class GitHubTrendingSource(BaseSource):
         self.session = requests.Session()
         self.session.headers.update({
             "Accept": "application/vnd.github+json",
-            "User-Agent": "TechDigest-ConsumerAppRadar/1.0",
+            "User-Agent": "TechDigest-ConsumerAppRadar/2.0",
         })
         if self.token:
             self.session.headers["Authorization"] = f"Bearer {self.token}"
@@ -170,32 +253,46 @@ class GitHubTrendingSource(BaseSource):
     def gradient(self) -> str:
         return "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
 
-    def fetch(self, limit: int = 18, language: str = "", since: str = "daily") -> SourceResult:
+    def fetch(self, limit: int = 20, language: str = "", since: str = "daily") -> SourceResult:
         """
-        按 6 大日常品类搜索 GitHub 开源应用，并严格校验存在现成安装包
+        按北京时间执行 A/B 班每日轮换，每班抓取 7 大日常品类并严格校验存在成品安装包
         """
         try:
             enable_dedup = os.environ.get("ENABLE_HISTORY_DEDUP", "true").lower() == "true"
             sent_ids = self._load_sent_ids() if enable_dedup else set()
 
+            # 统一使用北京时间（UTC+8），保证早 6:37 自动运行与白天手动测试处于同一班次
+            bj_tz = timezone(timedelta(hours=8))
+            bj_now = datetime.now(bj_tz)
+            day_of_year = bj_now.timetuple().tm_yday
+
+            if day_of_year % 2 == 1:
+                today_group = "A班"
+                categories = self.GROUP_A_CATEGORIES
+            else:
+                today_group = "B班"
+                categories = self.GROUP_B_CATEGORIES
+
+            # 同一班次每隔 2 天自动切换细分查询词顺序
+            cycle_index = day_of_year // 2
+
+            print(f"  🗓️ 今日执行【{today_group}】轮换（共 {len(categories)} 个品类）")
+
             items: list[NewsItem] = []
             seen_urls: set[str] = set()
             release_checks = 0
-            max_release_checks = 75 if self.token else 25
+            max_release_checks = 90 if self.token else 25
 
-            # 按日期轮换子查询，保证每天能持续发现不同细分软件
-            day_index = datetime.utcnow().timetuple().tm_yday
-            per_category_quota = max(2, (limit + len(self.CATEGORY_CONFIGS) - 1) // len(self.CATEGORY_CONFIGS))
+            per_category_quota = max(2, (limit + len(categories) - 1) // len(categories))
 
-            for cat in self.CATEGORY_CONFIGS:
+            for cat in categories:
                 if len(items) >= limit or release_checks >= max_release_checks:
                     break
 
                 cat_label = cat["label"]
                 queries = cat["queries"]
-                # 轮换主查询与备选查询顺序
-                ordered_queries = queries[day_index % len(queries):] + queries[:day_index % len(queries)]
-                since_date = (datetime.utcnow() - timedelta(days=cat["days"])).strftime("%Y-%m-%d")
+                ordered_queries = queries[cycle_index % len(queries):] + queries[:cycle_index % len(queries)]
+                since_date = (bj_now - timedelta(days=cat["days"])).strftime("%Y-%m-%d")
 
                 cat_found = 0
                 for raw_q in ordered_queries:
@@ -213,6 +310,9 @@ class GitHubTrendingSource(BaseSource):
                             break
 
                         repos = self._search_repos(full_query, page=page, per_page=25)
+                        # 控制 Search API 请求频率（上限 30 次/分钟），彻底避免限流
+                        time.sleep(2.1)
+
                         if not repos:
                             break
 
@@ -246,15 +346,15 @@ class GitHubTrendingSource(BaseSource):
                             items.append(item)
                             cat_found += 1
 
-                        # 轻微限速，避免触发 GitHub Search API 瞬时频率限制
-                        time.sleep(0.8)
-
             # 按星标重新排序并重编号
             items.sort(key=lambda x: x.score or 0, reverse=True)
             for idx, item in enumerate(items, 1):
                 item.rank = idx
 
-            print(f"  📦 日常软件雷达完成：校验 {release_checks} 个候选仓库，精选出 {len(items)} 个带安装包软件")
+            print(
+                f"  📦 【{today_group}】雷达完成：校验 {release_checks} 个候选仓库，"
+                f"精选出 {len(items)} 个带安装包软件"
+            )
             return self._create_success_result(items)
 
         except Exception as e:
@@ -285,7 +385,7 @@ class GitHubTrendingSource(BaseSource):
         try:
             resp = self.session.get(self.SEARCH_API_URL, params=params, timeout=20)
             if resp.status_code == 403:
-                print("  ⚠️ GitHub Search API 触发限流，跳过当前分页")
+                print("  ⚠️ GitHub Search API 触发限流，稍后自动跳过当前分页")
                 return []
             if resp.status_code != 200:
                 print(f"  ⚠️ 搜索请求失败 ({resp.status_code}): {query}")
@@ -390,7 +490,6 @@ class GitHubTrendingSource(BaseSource):
         tag_str = release_info.get("tag", "")
         version_part = f" {tag_str}" if tag_str else ""
 
-        # 把品类、支持平台和安装包名直接写进中文简介，方便人工一眼选品和 AI 打分
         enriched_desc_cn = (
             f"【{category_label} | {platforms_str}{version_part}】{desc_cn}"
             f"（安装包示例：{files_str}）"
@@ -429,7 +528,7 @@ class GitHubTrendingSource(BaseSource):
 
 if __name__ == "__main__":
     source = GitHubTrendingSource()
-    result = source.fetch(limit=6)
+    result = source.fetch(limit=10)
     if result.success:
         print(f"共获取 {result.count} 个日常开源软件：")
         for item in result.items:
