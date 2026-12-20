@@ -25,15 +25,10 @@ on:
           - 'true'
           - 'false'
 
-# 并发控制：防止 GitHub Actions 调度器异常导致的重复运行
-# 问题背景：GitHub Actions 的 cron 调度器存在已知的可靠性问题，
-# 在高负载时期可能会多次触发同一个 scheduled workflow，导致重复发送邮件
-# 解决方案：使用 concurrency 确保同一时间只有一个 workflow 在运行
 concurrency:
   group: daily-digest-workflow
-  cancel-in-progress: false  # 不取消正在运行的任务，只阻止新的重复任务排队
+  cancel-in-progress: false
 
-# 需要写入权限来提交历史记录
 permissions:
   contents: write
 
@@ -58,12 +53,19 @@ jobs:
 
       - name: 🚀 获取资讯并发送邮件
         env:
-          # 必需配置
+          # 收件邮箱（必填）
           TO_EMAIL: ${{ secrets.TO_EMAIL }}
-          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
 
-          # AI 总结配置
+          # QQ 邮箱 SMTP 发信配置（默认已适配 QQ 邮箱 465 端口）
+          SMTP_SERVER: ${{ secrets.SMTP_SERVER || 'smtp.qq.com' }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT || '465' }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+
+          # AI 选品配置（拿到 API Key 后在 Secrets 里补填即可自动生效）
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_API_URL: ${{ secrets.LLM_API_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
           GITHUB_USERNAME: ${{ secrets.GH_USERNAME }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -73,23 +75,17 @@ jobs:
           ENABLE_PRODUCTHUNT: 'true'
           ENABLE_DEVTO: 'true'
 
-          # 数量配置
-          GITHUB_LIMIT: '15'
+          # 数量配置（加大 GitHub 与 Product Hunt 选品池）
+          GITHUB_LIMIT: '20'
           HACKERNEWS_LIMIT: '10'
-          PRODUCTHUNT_LIMIT: '8'
-          DEVTO_LIMIT: '10'
+          PRODUCTHUNT_LIMIT: '10'
+          DEVTO_LIMIT: '8'
 
           # AI 总结开关
           ENABLE_AI_SUMMARY: ${{ github.event.inputs.enable_ai || 'true' }}
 
           # 历史去重开关（测试时可关闭）
           ENABLE_HISTORY_DEDUP: ${{ github.event.inputs.enable_dedup || 'true' }}
-
-          # 可选：使用 SMTP 替代 Resend
-          # SMTP_SERVER: ${{ secrets.SMTP_SERVER }}
-          # SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          # SMTP_USER: ${{ secrets.SMTP_USER }}
-          # SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
         run: |
           cd src
           python main.py
@@ -100,7 +96,6 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          # 检查是否有历史文件需要提交
           if [ -f "data/history.json" ]; then
             git add data/history.json
             git diff --staged --quiet || git commit -m "chore: update dedup history [skip ci]"
@@ -112,4 +107,3 @@ jobs:
         run: |
           echo "任务完成时间: $(date '+%Y-%m-%d %H:%M:%S UTC')"
           echo "北京时间: $(TZ='Asia/Shanghai' date '+%Y-%m-%d %H:%M:%S')"
-
