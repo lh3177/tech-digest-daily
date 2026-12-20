@@ -1,6 +1,6 @@
 """
 历史去重器
-持久化存储已发送的内容，避免重复推送
+持久化存储已发送的内容，默认永久去重，避免重复推送
 """
 
 import json
@@ -18,15 +18,16 @@ from models import NewsItem
 class HistoryDedup:
     """历史去重器（持久化）"""
 
-    DEFAULT_RETENTION_DAYS = 30
+    # 0 或 None 表示永久保留，不清理过期记录；如需按天数清理可改为正整数（如 90、365）
+    DEFAULT_RETENTION_DAYS = 0
 
-    def __init__(self, history_file: Optional[str] = None, retention_days: int = DEFAULT_RETENTION_DAYS):
+    def __init__(self, history_file: Optional[str] = None, retention_days: Optional[int] = DEFAULT_RETENTION_DAYS):
         """
         初始化历史去重器
 
         Args:
             history_file: 历史数据文件路径
-            retention_days: 数据保留天数
+            retention_days: 数据保留天数（0 或 None 表示永久去重）
         """
         if history_file:
             self.history_file = Path(history_file)
@@ -49,7 +50,10 @@ class HistoryDedup:
 
         try:
             with open(self.history_file, "r", encoding="utf-8") as f:
-                return json.load(f)
+                data = json.load(f)
+                if "sent_items" not in data or not isinstance(data["sent_items"], dict):
+                    data["sent_items"] = {}
+                return data
         except Exception as e:
             print(f"加载历史数据失败: {e}")
             return {
@@ -59,48 +63,30 @@ class HistoryDedup:
             }
 
     def is_sent_before(self, item: NewsItem) -> bool:
-        """
-        检查是否已发送过
-
-        Args:
-            item: 要检查的新闻项
-
-        Returns:
-            True 如果已发送过
-        """
+        """检查是否已发送过"""
         return item.unique_id in self._history["sent_items"]
 
     def mark_sent(self, items: list[NewsItem]):
-        """
-        标记为已发送
-
-        Args:
-            items: 已发送的新闻项列表
-        """
+        """标记为已发送（额外保存链接，方便在 GitHub 直接回查）"""
         today = datetime.now().strftime("%Y-%m-%d")
         for item in items:
             self._history["sent_items"][item.unique_id] = {
                 "date": today,
-                "title": item.title[:100],  # 只保存标题前100字符
-                "source": item.source.value
+                "title": item.title[:100],
+                "source": item.source.value,
+                "url": item.url
             }
 
     def filter_sent(self, items: list[NewsItem]) -> list[NewsItem]:
-        """
-        过滤已发送的项目
-
-        Args:
-            items: 原始列表
-
-        Returns:
-            过滤后的列表（只包含未发送过的）
-        """
+        """过滤已发送的项目，只保留未发送过的"""
         return [item for item in items if not self.is_sent_before(item)]
 
     def cleanup_old(self):
-        """清理过期数据"""
-        cutoff_date = (datetime.now() - timedelta(days=self.retention_days)).strftime("%Y-%m-%d")
+        """清理过期数据（retention_days <= 0 或 None 时永久保留）"""
+        if not self.retention_days or self.retention_days <= 0:
+            return
 
+        cutoff_date = (datetime.now() - timedelta(days=self.retention_days)).strftime("%Y-%m-%d")
         old_count = len(self._history["sent_items"])
 
         self._history["sent_items"] = {
@@ -114,19 +100,14 @@ class HistoryDedup:
 
     def save(self):
         """保存到文件"""
-        # 清理过期数据
         self.cleanup_old()
-
-        # 确保目录存在
         self.history_file.parent.mkdir(parents=True, exist_ok=True)
-
-        # 更新时间戳
         self._history["last_updated"] = datetime.now().isoformat()
 
         try:
             with open(self.history_file, "w", encoding="utf-8") as f:
                 json.dump(self._history, f, ensure_ascii=False, indent=2)
-            print(f"历史数据已保存: {len(self._history['sent_items'])} 条记录")
+            print(f"历史数据已保存: {len(self._history['sent_items'])} 条记录（永久去重）")
         except Exception as e:
             print(f"保存历史数据失败: {e}")
 
@@ -139,14 +120,12 @@ class HistoryDedup:
         """获取统计信息"""
         items = self._history["sent_items"]
 
-        # 按来源统计
         by_source = {}
         for item in items.values():
             if isinstance(item, dict):
                 source = item.get("source", "unknown")
                 by_source[source] = by_source.get(source, 0) + 1
 
-        # 按日期统计（最近7天）
         by_date = {}
         for item in items.values():
             if isinstance(item, dict):
@@ -161,7 +140,6 @@ class HistoryDedup:
 
 
 if __name__ == "__main__":
-    # 测试
     dedup = HistoryDedup()
     print(f"历史记录数: {dedup.total_sent}")
     print(f"统计信息: {dedup.get_stats()}")
