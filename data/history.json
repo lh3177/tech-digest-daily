@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T09:26:58.383044",
+  "last_updated": "2026-12-20T09:36:10.501112",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -210,6 +210,106 @@
     "3888eecb3f450ecd": {
       "date": "2026-12-20",
       "title": "HKUDS / Vibe-Trading",
+      "source": "github"
+    },
+    "c4d4774545aab9ea": {
+      "date": "2026-12-20",
+      "title": "signalapp / Signal-Android",
+      "source": "github"
+    },
+    "604c380d23338af9": {
+      "date": "2026-12-20",
+      "title": "pppscn / SmsForwarder",
+      "source": "github"
+    },
+    "5e11253ab368ee87": {
+      "date": "2026-12-20",
+      "title": "koodo-reader / koodo-reader",
+      "source": "github"
+    },
+    "5268c771cbba2d16": {
+      "date": "2026-12-20",
+      "title": "BeyondDimension / SteamTools",
+      "source": "github"
+    },
+    "e2c001f5c27b9d82": {
+      "date": "2026-12-20",
+      "title": "mihonapp / mihon",
+      "source": "github"
+    },
+    "b8db07bd77570faf": {
+      "date": "2026-12-20",
+      "title": "Droid-Deck / DroidDeck",
+      "source": "github"
+    },
+    "e19b89691267e9c5": {
+      "date": "2026-12-20",
+      "title": "brave / brave-browser",
+      "source": "github"
+    },
+    "3ec225496362b80e": {
+      "date": "2026-12-20",
+      "title": "storytold / pdfcraft",
+      "source": "github"
+    },
+    "ea56cf4ca7fefce6": {
+      "date": "2026-12-20",
+      "title": "beekeeper-studio / beekeeper-studio",
+      "source": "github"
+    },
+    "c805304a4b075aa7": {
+      "date": "2026-12-20",
+      "title": "open-ani / animeko",
+      "source": "github"
+    },
+    "5c647165ea55c1f6": {
+      "date": "2026-12-20",
+      "title": "CarGuo / GSYVideoPlayer",
+      "source": "github"
+    },
+    "033dbffa136dc09d": {
+      "date": "2026-12-20",
+      "title": "lively-community / lively",
+      "source": "github"
+    },
+    "d795b6ee01148ac6": {
+      "date": "2026-12-20",
+      "title": "moonlight-stream / moonlight-qt",
+      "source": "github"
+    },
+    "74fcac4dc47f02d1": {
+      "date": "2026-12-20",
+      "title": "ruffle-rs / ruffle",
+      "source": "github"
+    },
+    "33ddee7416c02528": {
+      "date": "2026-12-20",
+      "title": "algerkong / AlgerMusicPlayer",
+      "source": "github"
+    },
+    "002b2b377a201e69": {
+      "date": "2026-12-20",
+      "title": "MetrolistGroup / Metrolist",
+      "source": "github"
+    },
+    "1742f32641abfb23": {
+      "date": "2026-12-20",
+      "title": "maxrave-dev / SimpMusic",
+      "source": "github"
+    },
+    "94b2a0093647c081": {
+      "date": "2026-12-20",
+      "title": "niedev / RTranslator",
+      "source": "github"
+    },
+    "ba5d61b802a0007f": {
+      "date": "2026-12-20",
+      "title": "yang991178 / fluent-reader",
+      "source": "github"
+    },
+    "ea685b07b52f8e8e": {
+      "date": "2026-12-20",
+      "title": "CeuiLiSA / Pixiv-Shaft",
       "source": "github"
     }
   }
