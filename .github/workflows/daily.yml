@@ -71,9 +71,9 @@ jobs:
 
           # 数据源开关 (true/false)
           ENABLE_GITHUB: 'true'
-          ENABLE_HACKERNEWS: 'true'
+          ENABLE_HACKERNEWS: 'false'
           ENABLE_PRODUCTHUNT: 'true'
-          ENABLE_DEVTO: 'true'
+          ENABLE_DEVTO: 'false'
 
           # 数量配置（加大 GitHub 与 Product Hunt 选品池）
           GITHUB_LIMIT: '20'
