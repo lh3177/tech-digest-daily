@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T09:36:10.501112",
+  "last_updated": "2026-12-22T03:30:36.876816",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -311,6 +311,186 @@
       "date": "2026-12-20",
       "title": "CeuiLiSA / Pixiv-Shaft",
       "source": "github"
+    },
+    "9a8d4b521ea563ab": {
+      "date": "2026-12-22",
+      "title": "Tembo Bots",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/tembo-bots"
+    },
+    "49cc78a3ba8afbb8": {
+      "date": "2026-12-22",
+      "title": "Suno Spin",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/suno"
+    },
+    "8421b875aef71f93": {
+      "date": "2026-12-22",
+      "title": "Elyx",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/elyx-2"
+    },
+    "61e2fc9c2cb6ca5a": {
+      "date": "2026-12-22",
+      "title": "Year of Travel",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/year-of-travel"
+    },
+    "b0c4b804683b9ba1": {
+      "date": "2026-12-22",
+      "title": "Raycast Agents",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/raycast"
+    },
+    "c13dfce113b30563": {
+      "date": "2026-12-22",
+      "title": "Boski",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/boski"
+    },
+    "62f03eea3de3dff7": {
+      "date": "2026-12-22",
+      "title": "Cape",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/cape-2"
+    },
+    "f308303526f7cfeb": {
+      "date": "2026-12-22",
+      "title": "WhatsUp",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/whatsup"
+    },
+    "2335aa6303270a07": {
+      "date": "2026-12-22",
+      "title": "Lake Browser",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/lake-browser"
+    },
+    "6b5148aabe77c04a": {
+      "date": "2026-12-22",
+      "title": "A1152 Mouse Performance",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/a1152-mouse-performance"
+    },
+    "fa9aeb616cd489f8": {
+      "date": "2026-12-22",
+      "title": "qishibo / AnotherRedisDesktopManager",
+      "source": "github",
+      "url": "https://github.com/qishibo/AnotherRedisDesktopManager"
+    },
+    "c0d852632f485e19": {
+      "date": "2026-12-22",
+      "title": "microsoft / WSL",
+      "source": "github",
+      "url": "https://github.com/microsoft/WSL"
+    },
+    "9c8c2d44ed158c07": {
+      "date": "2026-12-22",
+      "title": "valinet / ExplorerPatcher",
+      "source": "github",
+      "url": "https://github.com/valinet/ExplorerPatcher"
+    },
+    "26052f5a5c610540": {
+      "date": "2026-12-22",
+      "title": "shadps4-emu / shadPS4",
+      "source": "github",
+      "url": "https://github.com/shadps4-emu/shadPS4"
+    },
+    "1692c6ee2eb0c690": {
+      "date": "2026-12-22",
+      "title": "telegramdesktop / tdesktop",
+      "source": "github",
+      "url": "https://github.com/telegramdesktop/tdesktop"
+    },
+    "d194019407f9c70f": {
+      "date": "2026-12-22",
+      "title": "Zackriya-Solutions / meetily",
+      "source": "github",
+      "url": "https://github.com/Zackriya-Solutions/meetily"
+    },
+    "7d01d4982e270654": {
+      "date": "2026-12-22",
+      "title": "barry-ran / QtScrcpy",
+      "source": "github",
+      "url": "https://github.com/barry-ran/QtScrcpy"
+    },
+    "170cd0a6dcb0f4a3": {
+      "date": "2026-12-22",
+      "title": "koreader / koreader",
+      "source": "github",
+      "url": "https://github.com/koreader/koreader"
+    },
+    "0178d1deb16bdaab": {
+      "date": "2026-12-22",
+      "title": "JunkFood02 / Seal",
+      "source": "github",
+      "url": "https://github.com/JunkFood02/Seal"
+    },
+    "cdad139e1eae0e25": {
+      "date": "2026-12-22",
+      "title": "Ray-lea / Argus",
+      "source": "github",
+      "url": "https://github.com/Ray-lea/Argus"
+    },
+    "e7814b1a530b35fe": {
+      "date": "2026-12-22",
+      "title": "keepassxreboot / keepassxc",
+      "source": "github",
+      "url": "https://github.com/keepassxreboot/keepassxc"
+    },
+    "fe9f7a25087c6ced": {
+      "date": "2026-12-22",
+      "title": "rxhanson / Rectangle",
+      "source": "github",
+      "url": "https://github.com/rxhanson/Rectangle"
+    },
+    "65efb6f083e10443": {
+      "date": "2026-12-22",
+      "title": "readest / readest",
+      "source": "github",
+      "url": "https://github.com/readest/readest"
+    },
+    "440df42764fd8704": {
+      "date": "2026-12-22",
+      "title": "ImranR98 / Obtainium",
+      "source": "github",
+      "url": "https://github.com/ImranR98/Obtainium"
+    },
+    "5318a4ce7d21d1ba": {
+      "date": "2026-12-22",
+      "title": "google / filament",
+      "source": "github",
+      "url": "https://github.com/google/filament"
+    },
+    "83f626373efc0dc1": {
+      "date": "2026-12-22",
+      "title": "brunodev85 / winlator",
+      "source": "github",
+      "url": "https://github.com/brunodev85/winlator"
+    },
+    "433b1a7dd45696b4": {
+      "date": "2026-12-22",
+      "title": "omnivore-app / omnivore",
+      "source": "github",
+      "url": "https://github.com/omnivore-app/omnivore"
+    },
+    "36c5b90e5b2a10a5": {
+      "date": "2026-12-22",
+      "title": "1Remote / 1Remote",
+      "source": "github",
+      "url": "https://github.com/1Remote/1Remote"
+    },
+    "bee21c9f912f417d": {
+      "date": "2026-12-22",
+      "title": "antares-sql / antares",
+      "source": "github",
+      "url": "https://github.com/antares-sql/antares"
+    },
+    "d3356060ada928b6": {
+      "date": "2026-12-22",
+      "title": "drl990114 / MarkFlowy",
+      "source": "github",
+      "url": "https://github.com/drl990114/MarkFlowy"
     }
   }
 }
