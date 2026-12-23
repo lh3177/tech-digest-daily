@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T03:30:36.876816",
+  "last_updated": "2026-12-23T02:53:49.726025",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -491,6 +491,186 @@
       "title": "drl990114 / MarkFlowy",
       "source": "github",
       "url": "https://github.com/drl990114/MarkFlowy"
+    },
+    "5e7003c5e5848be6": {
+      "date": "2026-12-23",
+      "title": "LFM3-DFlash2",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/lfm2"
+    },
+    "aec6430cff166928": {
+      "date": "2026-12-23",
+      "title": "String",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/string-3"
+    },
+    "6ba7d52cd0044d40": {
+      "date": "2026-12-23",
+      "title": "GPT-Ada",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/openai"
+    },
+    "1b630a4528e975fa": {
+      "date": "2026-12-23",
+      "title": "Claude Opus 5.6",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/claude"
+    },
+    "8ed76d0f711e179e": {
+      "date": "2026-12-23",
+      "title": "MotionUIKit",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/motionuikit"
+    },
+    "4658e5ef128f0103": {
+      "date": "2026-12-23",
+      "title": "Call.md",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/call-md"
+    },
+    "811cc53a8a4a7139": {
+      "date": "2026-12-23",
+      "title": "Shell",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/shopify"
+    },
+    "facc9d3c6697f76c": {
+      "date": "2026-12-23",
+      "title": "Higgsfield Anime Studio",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/higgsfield"
+    },
+    "c0d833cdb67aa856": {
+      "date": "2026-12-23",
+      "title": "Ample Computer",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/ample-computer"
+    },
+    "3aa811c5e2587179": {
+      "date": "2026-12-23",
+      "title": "Matty",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/matty-2"
+    },
+    "f2f7e303ad9af8e4": {
+      "date": "2026-12-23",
+      "title": "Anil-matcha / Open-Generative-AI",
+      "source": "github",
+      "url": "https://github.com/Anil-matcha/Open-Generative-AI"
+    },
+    "7370cab1f096cc25": {
+      "date": "2026-12-23",
+      "title": "RSSNext / Folo",
+      "source": "github",
+      "url": "https://github.com/RSSNext/Folo"
+    },
+    "2a6551d16e372321": {
+      "date": "2026-12-23",
+      "title": "webadderallorg / Recordly",
+      "source": "github",
+      "url": "https://github.com/webadderallorg/Recordly"
+    },
+    "bbe053d18d62d23a": {
+      "date": "2026-12-23",
+      "title": "pear-devs / pear-desktop",
+      "source": "github",
+      "url": "https://github.com/pear-devs/pear-desktop"
+    },
+    "ea001bfd51f7a2e4": {
+      "date": "2026-12-23",
+      "title": "deskflow / deskflow",
+      "source": "github",
+      "url": "https://github.com/deskflow/deskflow"
+    },
+    "eeaf9b0a846d0e4c": {
+      "date": "2026-12-23",
+      "title": "floci-io / floci",
+      "source": "github",
+      "url": "https://github.com/floci-io/floci"
+    },
+    "53cacfe87f3b815b": {
+      "date": "2026-12-23",
+      "title": "ReVanced / revanced-manager",
+      "source": "github",
+      "url": "https://github.com/ReVanced/revanced-manager"
+    },
+    "926ffc575d8f827d": {
+      "date": "2026-12-23",
+      "title": "wezterm / wezterm",
+      "source": "github",
+      "url": "https://github.com/wezterm/wezterm"
+    },
+    "a9760913a5e0372b": {
+      "date": "2026-12-23",
+      "title": "cloudreve / cloudreve",
+      "source": "github",
+      "url": "https://github.com/cloudreve/cloudreve"
+    },
+    "b6b4a7603acf48a0": {
+      "date": "2026-12-23",
+      "title": "Z-Siqi / Clash-for-Windows_Chinese",
+      "source": "github",
+      "url": "https://github.com/Z-Siqi/Clash-for-Windows_Chinese"
+    },
+    "e95385cef7850012": {
+      "date": "2026-12-23",
+      "title": "Wox-launcher / Wox",
+      "source": "github",
+      "url": "https://github.com/Wox-launcher/Wox"
+    },
+    "0ccc5a4ed8f98707": {
+      "date": "2026-12-23",
+      "title": "mbadolato / iTerm2-Color-Schemes",
+      "source": "github",
+      "url": "https://github.com/mbadolato/iTerm2-Color-Schemes"
+    },
+    "d8a2269509b89690": {
+      "date": "2026-12-23",
+      "title": "anefzaoui / misterdownloadmanager",
+      "source": "github",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager"
+    },
+    "f66d61d06e73dad3": {
+      "date": "2026-12-23",
+      "title": "QL-Win / QuickLook",
+      "source": "github",
+      "url": "https://github.com/QL-Win/QuickLook"
+    },
+    "9c7745757abacbfe": {
+      "date": "2026-12-23",
+      "title": "super-productivity / super-productivity",
+      "source": "github",
+      "url": "https://github.com/super-productivity/super-productivity"
+    },
+    "101db101495ae661": {
+      "date": "2026-12-23",
+      "title": "dyang886 / Game-Cheats-Manager",
+      "source": "github",
+      "url": "https://github.com/dyang886/Game-Cheats-Manager"
+    },
+    "36f9db16dc6cf9ac": {
+      "date": "2026-12-23",
+      "title": "Minireel / HGhub",
+      "source": "github",
+      "url": "https://github.com/Minireel/HGhub"
+    },
+    "cfe5268fefff2ad2": {
+      "date": "2026-12-23",
+      "title": "moonlight-stream / moonlight-android",
+      "source": "github",
+      "url": "https://github.com/moonlight-stream/moonlight-android"
+    },
+    "958c50b9dee15dec": {
+      "date": "2026-12-23",
+      "title": "plainhub / plain-app",
+      "source": "github",
+      "url": "https://github.com/plainhub/plain-app"
+    },
+    "189b1b2ad48473ef": {
+      "date": "2026-12-23",
+      "title": "reqable / reqable-app",
+      "source": "github",
+      "url": "https://github.com/reqable/reqable-app"
     }
   }
 }
