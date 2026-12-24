@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T02:53:49.726025",
+  "last_updated": "2026-12-24T02:55:48.886601",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -671,6 +671,168 @@
       "title": "reqable / reqable-app",
       "source": "github",
       "url": "https://github.com/reqable/reqable-app"
+    },
+    "e5ac93b8c12d03d6": {
+      "date": "2026-12-24",
+      "title": "Mistral 5",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/mistral-7b"
+    },
+    "3cf876fe44aa702e": {
+      "date": "2026-12-24",
+      "title": "edie",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/edie"
+    },
+    "b5d146881351a4e1": {
+      "date": "2026-12-24",
+      "title": "Osaurus for iPhone and iPad",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/osaurus"
+    },
+    "6a172d6286727e7f": {
+      "date": "2026-12-24",
+      "title": "Muse Glimmer 1.5",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/muse-by-meta"
+    },
+    "a3cb3b0c1fa9af9d": {
+      "date": "2026-12-24",
+      "title": "YoLearn Live Tutor",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/yolearn-voice-tutor"
+    },
+    "95cfaa1d3a876e99": {
+      "date": "2026-12-24",
+      "title": "Playyy",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/playyy"
+    },
+    "cd3f90121be40bcf": {
+      "date": "2026-12-24",
+      "title": "Perplexity Search API",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/perplexity-ai"
+    },
+    "b61a600c3b9e4587": {
+      "date": "2026-12-24",
+      "title": "Browser use Permission Layer for agents",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents"
+    },
+    "3d1add94b5f608c9": {
+      "date": "2026-12-24",
+      "title": "Things MCP",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/things"
+    },
+    "62f7395d3c242b96": {
+      "date": "2026-12-24",
+      "title": "balena-io / etcher",
+      "source": "github",
+      "url": "https://github.com/balena-io/etcher"
+    },
+    "8088d27b11eb5bed": {
+      "date": "2026-12-24",
+      "title": "ankitects / anki",
+      "source": "github",
+      "url": "https://github.com/ankitects/anki"
+    },
+    "62a401f0389384b6": {
+      "date": "2026-12-24",
+      "title": "flameshot-org / flameshot",
+      "source": "github",
+      "url": "https://github.com/flameshot-org/flameshot"
+    },
+    "b3fc0888ed9bdfbf": {
+      "date": "2026-12-24",
+      "title": "Molunerfinn / PicGo",
+      "source": "github",
+      "url": "https://github.com/Molunerfinn/PicGo"
+    },
+    "3adab56acaa31031": {
+      "date": "2026-12-24",
+      "title": "AprilNEA / OpenLogi",
+      "source": "github",
+      "url": "https://github.com/AprilNEA/OpenLogi"
+    },
+    "156be90b7b748fd8": {
+      "date": "2026-12-24",
+      "title": "danielgatis / rembg",
+      "source": "github",
+      "url": "https://github.com/danielgatis/rembg"
+    },
+    "444504f4778cdf59": {
+      "date": "2026-12-24",
+      "title": "XiaoYouChR / Ghost-Downloader-3",
+      "source": "github",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    },
+    "fb30fe8cdb66a711": {
+      "date": "2026-12-24",
+      "title": "yuaotian / go-cursor-help",
+      "source": "github",
+      "url": "https://github.com/yuaotian/go-cursor-help"
+    },
+    "c456af15be5d20f8": {
+      "date": "2026-12-24",
+      "title": "Koimsurai / Arke",
+      "source": "github",
+      "url": "https://github.com/Koimsurai/Arke"
+    },
+    "1e881fc384864d5d": {
+      "date": "2026-12-24",
+      "title": "ayangweb / BongoCat",
+      "source": "github",
+      "url": "https://github.com/ayangweb/BongoCat"
+    },
+    "723348758d7abd7d": {
+      "date": "2026-12-24",
+      "title": "felixrieseberg / windows95",
+      "source": "github",
+      "url": "https://github.com/felixrieseberg/windows95"
+    },
+    "fc0dcc594b6a06a5": {
+      "date": "2026-12-24",
+      "title": "winboat-org / winboat",
+      "source": "github",
+      "url": "https://github.com/winboat-org/winboat"
+    },
+    "234827182dce38dd": {
+      "date": "2026-12-24",
+      "title": "ntdevlabs / tiny11builder",
+      "source": "github",
+      "url": "https://github.com/ntdevlabs/tiny11builder"
+    },
+    "c3b5bcc0daba1eb6": {
+      "date": "2026-12-24",
+      "title": "gelenmedya / rustyfiles",
+      "source": "github",
+      "url": "https://github.com/gelenmedya/rustyfiles"
+    },
+    "ed289885ff8901d8": {
+      "date": "2026-12-24",
+      "title": "amir1376 / ab-download-manager",
+      "source": "github",
+      "url": "https://github.com/amir1376/ab-download-manager"
+    },
+    "3fafe1e4f61589df": {
+      "date": "2026-12-24",
+      "title": "Anxcye / anx-reader",
+      "source": "github",
+      "url": "https://github.com/Anxcye/anx-reader"
+    },
+    "3ddac9e626b300cc": {
+      "date": "2026-12-24",
+      "title": "ReadYouApp / ReadYou",
+      "source": "github",
+      "url": "https://github.com/ReadYouApp/ReadYou"
+    },
+    "65aaeedabca54e8d": {
+      "date": "2026-12-24",
+      "title": "ciromattia / kcc",
+      "source": "github",
+      "url": "https://github.com/ciromattia/kcc"
     }
   }
 }
