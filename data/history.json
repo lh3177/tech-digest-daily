@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T02:55:48.886601",
+  "last_updated": "2026-12-25T02:46:22.068396",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -833,6 +833,168 @@
       "title": "ciromattia / kcc",
       "source": "github",
       "url": "https://github.com/ciromattia/kcc"
+    },
+    "c7ddf619ac0f9045": {
+      "date": "2026-12-25",
+      "title": "Skylight",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/skylight-5"
+    },
+    "679d4cc3712dc9bb": {
+      "date": "2026-12-25",
+      "title": "21st",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers"
+    },
+    "5249d1f47f93e658": {
+      "date": "2026-12-25",
+      "title": "Flights by The Weather Channel",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel"
+    },
+    "47503b9e53395eb9": {
+      "date": "2026-12-25",
+      "title": "Roblox Build",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/roblox"
+    },
+    "742468d0637844b3": {
+      "date": "2026-12-25",
+      "title": "Fastdive",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/fastdive"
+    },
+    "cacad0167667ff3e": {
+      "date": "2026-12-25",
+      "title": "n8n Werk",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/n8n-io"
+    },
+    "dd0091e12ff9b622": {
+      "date": "2026-12-25",
+      "title": "Prismfold",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/prismfold"
+    },
+    "f5888ba7ec04e2e3": {
+      "date": "2026-12-25",
+      "title": "Railway Express",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/railway-2"
+    },
+    "26ea28dd9d0cf6ce": {
+      "date": "2026-12-25",
+      "title": "PlainReq",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/plainreq"
+    },
+    "3f1067f441266678": {
+      "date": "2026-12-25",
+      "title": "binwiederhier / ntfy",
+      "source": "github",
+      "url": "https://github.com/binwiederhier/ntfy"
+    },
+    "a2880da061270512": {
+      "date": "2026-12-25",
+      "title": "getpaseo / paseo",
+      "source": "github",
+      "url": "https://github.com/getpaseo/paseo"
+    },
+    "4b833bff358f9f22": {
+      "date": "2026-12-25",
+      "title": "nextai-translator / nextai-translator",
+      "source": "github",
+      "url": "https://github.com/nextai-translator/nextai-translator"
+    },
+    "6af3df4deb2e1908": {
+      "date": "2026-12-25",
+      "title": "obsidianmd / obsidian-releases",
+      "source": "github",
+      "url": "https://github.com/obsidianmd/obsidian-releases"
+    },
+    "5b83cb78c6cf034d": {
+      "date": "2026-12-25",
+      "title": "longbridge / gpui-kit",
+      "source": "github",
+      "url": "https://github.com/longbridge/gpui-kit"
+    },
+    "f2475072488e7276": {
+      "date": "2026-12-25",
+      "title": "Atlas-OS / Atlas",
+      "source": "github",
+      "url": "https://github.com/Atlas-OS/Atlas"
+    },
+    "be1cc6c7cd90ec95": {
+      "date": "2026-12-25",
+      "title": "tiann / iDroid",
+      "source": "github",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    "f20ebd9659517d93": {
+      "date": "2026-12-25",
+      "title": "simplex-chat / simplex-chat",
+      "source": "github",
+      "url": "https://github.com/simplex-chat/simplex-chat"
+    },
+    "36d9fe11a92f0613": {
+      "date": "2026-12-25",
+      "title": "ersinkoc / phonebox",
+      "source": "github",
+      "url": "https://github.com/ersinkoc/phonebox"
+    },
+    "13cb50953bc3ec06": {
+      "date": "2026-12-25",
+      "title": "OpenRA / OpenRA",
+      "source": "github",
+      "url": "https://github.com/OpenRA/OpenRA"
+    },
+    "f04bf7788aebbb42": {
+      "date": "2026-12-25",
+      "title": "chthollyphile / folia-major",
+      "source": "github",
+      "url": "https://github.com/chthollyphile/folia-major"
+    },
+    "7986386cbd1a557c": {
+      "date": "2026-12-25",
+      "title": "yairm210 / Unciv",
+      "source": "github",
+      "url": "https://github.com/yairm210/Unciv"
+    },
+    "e63fec544ba722b6": {
+      "date": "2026-12-25",
+      "title": "realidkroo / Mochy-Music",
+      "source": "github",
+      "url": "https://github.com/realidkroo/Mochy-Music"
+    },
+    "5708c310bc223d00": {
+      "date": "2026-12-25",
+      "title": "jeffvli / feishin",
+      "source": "github",
+      "url": "https://github.com/jeffvli/feishin"
+    },
+    "5afa1ccd15d47ba8": {
+      "date": "2026-12-25",
+      "title": "IridiumIO / CompactGUI",
+      "source": "github",
+      "url": "https://github.com/IridiumIO/CompactGUI"
+    },
+    "d4a180a4bbcfe9b9": {
+      "date": "2026-12-25",
+      "title": "gsantner / markor",
+      "source": "github",
+      "url": "https://github.com/gsantner/markor"
+    },
+    "128e250ea839b903": {
+      "date": "2026-12-25",
+      "title": "czy0729 / Bangumi",
+      "source": "github",
+      "url": "https://github.com/czy0729/Bangumi"
+    },
+    "8b0c5049c89a81c0": {
+      "date": "2026-12-25",
+      "title": "celzero / rethink-app",
+      "source": "github",
+      "url": "https://github.com/celzero/rethink-app"
     }
   }
 }
