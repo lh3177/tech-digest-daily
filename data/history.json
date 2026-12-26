@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-25T02:46:22.068396",
+  "last_updated": "2026-12-26T02:38:03.465847",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -995,6 +995,126 @@
       "title": "celzero / rethink-app",
       "source": "github",
       "url": "https://github.com/celzero/rethink-app"
+    },
+    "de973cd584e5fdb3": {
+      "date": "2026-12-26",
+      "title": "HeyMint",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/hey-mint"
+    },
+    "f8efb768780a6012": {
+      "date": "2026-12-26",
+      "title": "Comilla",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/comilla"
+    },
+    "3a32542b18968c9d": {
+      "date": "2026-12-26",
+      "title": "Diffkind",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/diffkind"
+    },
+    "50ca4c3a5665371a": {
+      "date": "2026-12-26",
+      "title": "Vercel Drives",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/vercel"
+    },
+    "07857e96f78f8bc9": {
+      "date": "2026-12-26",
+      "title": "Sound Generation in ChatGPT and Codex",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/chatgpt"
+    },
+    "e333ec1b922fd205": {
+      "date": "2026-12-26",
+      "title": "Neutrino-2",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/neutrino-2"
+    },
+    "554ceb1668b3a2d9": {
+      "date": "2026-12-26",
+      "title": "Apps in ElevenCreative",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs"
+    },
+    "a50c2f82a59994cf": {
+      "date": "2026-12-26",
+      "title": "Airgen",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/airgen"
+    },
+    "4d12ab4d84b510cd": {
+      "date": "2026-12-26",
+      "title": "Bun 1.5",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/bun-4"
+    },
+    "885b91dee30db7b9": {
+      "date": "2026-12-26",
+      "title": "nashsu / llm_wiki",
+      "source": "github",
+      "url": "https://github.com/nashsu/llm_wiki"
+    },
+    "ea218441d9e69fb3": {
+      "date": "2026-12-26",
+      "title": "Rem0o / FanControl.Releases",
+      "source": "github",
+      "url": "https://github.com/Rem0o/FanControl.Releases"
+    },
+    "158f394e62c8e283": {
+      "date": "2026-12-26",
+      "title": "bluesky-social / social-app",
+      "source": "github",
+      "url": "https://github.com/bluesky-social/social-app"
+    },
+    "9259b146ec9d835a": {
+      "date": "2026-12-26",
+      "title": "material-components / material-components-android",
+      "source": "github",
+      "url": "https://github.com/material-components/material-components-android"
+    },
+    "7ca4f8bcb8f16ab8": {
+      "date": "2026-12-26",
+      "title": "getlantern / lantern",
+      "source": "github",
+      "url": "https://github.com/getlantern/lantern"
+    },
+    "f91cc615c860e2cd": {
+      "date": "2026-12-26",
+      "title": "mg-chao / snow-shot",
+      "source": "github",
+      "url": "https://github.com/mg-chao/snow-shot"
+    },
+    "bbf177d3cade055e": {
+      "date": "2026-12-26",
+      "title": "komikku-app / komikku",
+      "source": "github",
+      "url": "https://github.com/komikku-app/komikku"
+    },
+    "65755773160ca8e6": {
+      "date": "2026-12-26",
+      "title": "foobnix / LibreraReader",
+      "source": "github",
+      "url": "https://github.com/foobnix/LibreraReader"
+    },
+    "654c2988ae4989f8": {
+      "date": "2026-12-26",
+      "title": "nkanaev / yarr",
+      "source": "github",
+      "url": "https://github.com/nkanaev/yarr"
+    },
+    "0bd466522b32144f": {
+      "date": "2026-12-26",
+      "title": "ransome1 / sleek",
+      "source": "github",
+      "url": "https://github.com/ransome1/sleek"
+    },
+    "83232addf2af07f6": {
+      "date": "2026-12-26",
+      "title": "raoxwup / haka_comic",
+      "source": "github",
+      "url": "https://github.com/raoxwup/haka_comic"
     }
   }
 }
