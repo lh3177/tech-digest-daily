@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-26T02:38:03.465847",
+  "last_updated": "2026-12-27T01:53:33.564982",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -1115,6 +1115,108 @@
       "title": "raoxwup / haka_comic",
       "source": "github",
       "url": "https://github.com/raoxwup/haka_comic"
+    },
+    "e7bf0cf41afc7ff4": {
+      "date": "2026-12-27",
+      "title": "Google Stitch Skills",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/stitch-by-google"
+    },
+    "94fbc14cf246fbc4": {
+      "date": "2026-12-27",
+      "title": "SolidCraft",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/solidcraft"
+    },
+    "00f0de028c9afd3a": {
+      "date": "2026-12-27",
+      "title": "Second Brain for AI 4.2",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare"
+    },
+    "358c4e03eeb7288b": {
+      "date": "2026-12-27",
+      "title": "Google Flow Agent",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/google-flow"
+    },
+    "cea9f393ecf17a8e": {
+      "date": "2026-12-27",
+      "title": "Loglane",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/polylane"
+    },
+    "08dfd5853d2dd182": {
+      "date": "2026-12-27",
+      "title": "musistudio / claude-code-router",
+      "source": "github",
+      "url": "https://github.com/musistudio/claude-code-router"
+    },
+    "e1d0688c7c784be0": {
+      "date": "2026-12-27",
+      "title": "yuliskov / SmartTube",
+      "source": "github",
+      "url": "https://github.com/yuliskov/SmartTube"
+    },
+    "8cdd4a2f927bcd1f": {
+      "date": "2026-12-27",
+      "title": "qdrant / qdrant",
+      "source": "github",
+      "url": "https://github.com/qdrant/qdrant"
+    },
+    "c46aedb288fe2eef": {
+      "date": "2026-12-27",
+      "title": "rukamori / ArchiveTune",
+      "source": "github",
+      "url": "https://github.com/rukamori/ArchiveTune"
+    },
+    "61d8983c413f4256": {
+      "date": "2026-12-27",
+      "title": "valentderah / totk-pc-recomp",
+      "source": "github",
+      "url": "https://github.com/valentderah/totk-pc-recomp"
+    },
+    "95e48655a837bd96": {
+      "date": "2026-12-27",
+      "title": "4gray / iptvnator",
+      "source": "github",
+      "url": "https://github.com/4gray/iptvnator"
+    },
+    "bd6b1e0f3b7f6163": {
+      "date": "2026-12-27",
+      "title": "snapcast / snapcast",
+      "source": "github",
+      "url": "https://github.com/snapcast/snapcast"
+    },
+    "653cdb03296f3a46": {
+      "date": "2026-12-27",
+      "title": "streetcomplete / StreetComplete",
+      "source": "github",
+      "url": "https://github.com/streetcomplete/StreetComplete"
+    },
+    "e04a8f824dcb416e": {
+      "date": "2026-12-27",
+      "title": "Swordfish90 / Lemuroid",
+      "source": "github",
+      "url": "https://github.com/Swordfish90/Lemuroid"
+    },
+    "3a3e2deafd44a721": {
+      "date": "2026-12-27",
+      "title": "gokadzev / Musify",
+      "source": "github",
+      "url": "https://github.com/gokadzev/Musify"
+    },
+    "b780a63031d96713": {
+      "date": "2026-12-27",
+      "title": "Shrey113 / Android-Dex",
+      "source": "github",
+      "url": "https://github.com/Shrey113/Android-Dex"
+    },
+    "aa0253461232c9bd": {
+      "date": "2026-12-27",
+      "title": "Warzone2100 / warzone2100",
+      "source": "github",
+      "url": "https://github.com/Warzone2100/warzone2100"
     }
   }
 }
