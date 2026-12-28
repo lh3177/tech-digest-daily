@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T01:53:33.564982",
+  "last_updated": "2026-12-28T02:22:13.699800",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -1217,6 +1217,120 @@
       "title": "Warzone2100 / warzone2100",
       "source": "github",
       "url": "https://github.com/Warzone2100/warzone2100"
+    },
+    "1792d327dc2a6472": {
+      "date": "2026-12-28",
+      "title": "ElevenLabs Voice Design v4",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/elevenlabs"
+    },
+    "378686a89bace820": {
+      "date": "2026-12-28",
+      "title": "Hy4.1-flash",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b"
+    },
+    "4c9eafe3fb62da08": {
+      "date": "2026-12-28",
+      "title": "Traversal: Remote Desktop",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/traversal-remote-desktop"
+    },
+    "1f50ead1ff6d7aa6": {
+      "date": "2026-12-28",
+      "title": "T3 Code v0.1.18",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/t3-code"
+    },
+    "745545cca50990ec": {
+      "date": "2026-12-28",
+      "title": "Tower of HN",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/tower-of-hn"
+    },
+    "cf523b012314d010": {
+      "date": "2026-12-28",
+      "title": "Blood Browser",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/blood-browser"
+    },
+    "e410c2810f7db1d4": {
+      "date": "2026-12-28",
+      "title": "Reverse API Engineer",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/reverse-api-engineer"
+    },
+    "945c96c55e7e0db4": {
+      "date": "2026-12-28",
+      "title": "whatthefuck.in",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/whatthefuck-in"
+    },
+    "dafcc5d5cc84be07": {
+      "date": "2026-12-28",
+      "title": "Learning Loop Lab",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/learning-loop-lab"
+    },
+    "2847110019d9dfe3": {
+      "date": "2026-12-28",
+      "title": "KineForge Walker",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/kineforge-walker"
+    },
+    "3e01275ca10d70a9": {
+      "date": "2026-12-28",
+      "title": "TranslucentTB / TranslucentTB",
+      "source": "github",
+      "url": "https://github.com/TranslucentTB/TranslucentTB"
+    },
+    "07395ccee5b58710": {
+      "date": "2026-12-28",
+      "title": "xtool-org / xtool",
+      "source": "github",
+      "url": "https://github.com/xtool-org/xtool"
+    },
+    "54c474e9a3c2c8b4": {
+      "date": "2026-12-28",
+      "title": "TGSAN / CMWTAT_Digital_Edition",
+      "source": "github",
+      "url": "https://github.com/TGSAN/CMWTAT_Digital_Edition"
+    },
+    "ff5af0e2e05178f4": {
+      "date": "2026-12-28",
+      "title": "l0ng-ai / openidea",
+      "source": "github",
+      "url": "https://github.com/l0ng-ai/openidea"
+    },
+    "7d21b207d7617196": {
+      "date": "2026-12-28",
+      "title": "PurpleDoubleD / locally-uncensored",
+      "source": "github",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    "f252ba96214e1ce3": {
+      "date": "2026-12-28",
+      "title": "lightningpixel / modly",
+      "source": "github",
+      "url": "https://github.com/lightningpixel/modly"
+    },
+    "8a624ad88ddf7225": {
+      "date": "2026-12-28",
+      "title": "MewX / light-novel-library_Wenku8_Android",
+      "source": "github",
+      "url": "https://github.com/MewX/light-novel-library_Wenku8_Android"
+    },
+    "bce5b428e3694869": {
+      "date": "2026-12-28",
+      "title": "Athou / commafeed",
+      "source": "github",
+      "url": "https://github.com/Athou/commafeed"
+    },
+    "4644ae6b79c7d08b": {
+      "date": "2026-12-28",
+      "title": "spacecowboy / Feeder",
+      "source": "github",
+      "url": "https://github.com/spacecowboy/Feeder"
     }
   }
 }
