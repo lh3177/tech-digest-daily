@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T02:22:13.699800",
+  "last_updated": "2026-12-29T04:25:28.967427",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -1331,6 +1331,102 @@
       "title": "spacecowboy / Feeder",
       "source": "github",
       "url": "https://github.com/spacecowboy/Feeder"
+    },
+    "9a680224b00c7a41": {
+      "date": "2026-12-29",
+      "title": "Grind",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/grind-4"
+    },
+    "1bd9cd0e13ad6c32": {
+      "date": "2026-12-29",
+      "title": "Willow Notetaker for iOS",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/willow-voice"
+    },
+    "4c7de38c8d68b76d": {
+      "date": "2026-12-29",
+      "title": "visiongrep",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/visiongrep"
+    },
+    "592c499e0b4fb245": {
+      "date": "2026-12-29",
+      "title": "ZigZag",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df"
+    },
+    "973cb0dea0912bb1": {
+      "date": "2026-12-29",
+      "title": "BigPizzaV3 / CodexPlusPlus",
+      "source": "github",
+      "url": "https://github.com/BigPizzaV3/CodexPlusPlus"
+    },
+    "bb9d2ce5de648740": {
+      "date": "2026-12-29",
+      "title": "onyx-dot-app / onyx",
+      "source": "github",
+      "url": "https://github.com/onyx-dot-app/onyx"
+    },
+    "76e5d7fa2e29211b": {
+      "date": "2026-12-29",
+      "title": "zeroclaw-labs / zeroclaw",
+      "source": "github",
+      "url": "https://github.com/zeroclaw-labs/zeroclaw"
+    },
+    "9be5f9f0d64a1059": {
+      "date": "2026-12-29",
+      "title": "hooke007 / mpv_PlayKit",
+      "source": "github",
+      "url": "https://github.com/hooke007/mpv_PlayKit"
+    },
+    "98527b8482624071": {
+      "date": "2026-12-29",
+      "title": "Moriafly / SaltPlayerSource",
+      "source": "github",
+      "url": "https://github.com/Moriafly/SaltPlayerSource"
+    },
+    "a013e9bf69b027b6": {
+      "date": "2026-12-29",
+      "title": "yangbin1322 / hongguo-player",
+      "source": "github",
+      "url": "https://github.com/yangbin1322/hongguo-player"
+    },
+    "a3c923d3b91121d0": {
+      "date": "2026-12-29",
+      "title": "vivizzz007 / vivi-music",
+      "source": "github",
+      "url": "https://github.com/vivizzz007/vivi-music"
+    },
+    "d310740ff1b5eb6d": {
+      "date": "2026-12-29",
+      "title": "mpv-android / mpv-android",
+      "source": "github",
+      "url": "https://github.com/mpv-android/mpv-android"
+    },
+    "59a15286b20b262d": {
+      "date": "2026-12-29",
+      "title": "ybblab / Jiumi",
+      "source": "github",
+      "url": "https://github.com/ybblab/Jiumi"
+    },
+    "4d666b5e263367d8": {
+      "date": "2026-12-29",
+      "title": "stepmania / stepmania",
+      "source": "github",
+      "url": "https://github.com/stepmania/stepmania"
+    },
+    "012d2c1f7ce0b28a": {
+      "date": "2026-12-29",
+      "title": "dominostars / playtranslate",
+      "source": "github",
+      "url": "https://github.com/dominostars/playtranslate"
+    },
+    "e29ced9d010dc7de": {
+      "date": "2026-12-29",
+      "title": "drwhut / tabletop-club",
+      "source": "github",
+      "url": "https://github.com/drwhut/tabletop-club"
     }
   }
 }
