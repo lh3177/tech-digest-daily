@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-29T04:25:28.967427",
+  "last_updated": "2026-12-30T02:59:35.385280",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -1427,6 +1427,114 @@
       "title": "drwhut / tabletop-club",
       "source": "github",
       "url": "https://github.com/drwhut/tabletop-club"
+    },
+    "859fa9c64b4dcc51": {
+      "date": "2026-12-30",
+      "title": "Rimlet",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/rimlet"
+    },
+    "d70fe09b06e0461a": {
+      "date": "2026-12-30",
+      "title": "NVIDIA Open Computer Agent (NOCA)",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/nvidia"
+    },
+    "323a8e7f62c2a314": {
+      "date": "2026-12-30",
+      "title": "Ask by AllthingsPM",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course"
+    },
+    "0a3614bbc5e28baf": {
+      "date": "2026-12-30",
+      "title": "Wee Woo",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/wee-woo"
+    },
+    "c9be0ee9ea4691f2": {
+      "date": "2026-12-30",
+      "title": "Cloudy",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/cloudy-7"
+    },
+    "f9e9553a337a55ff": {
+      "date": "2026-12-30",
+      "title": "Stint Browser",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/stint"
+    },
+    "7bd374441b5064f3": {
+      "date": "2026-12-30",
+      "title": "Latte",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/latte"
+    },
+    "9554e43a0c7da336": {
+      "date": "2026-12-30",
+      "title": "Andromedus",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/andromedus"
+    },
+    "1b0d60662d14d4c0": {
+      "date": "2026-12-30",
+      "title": "Nuko",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/nuko"
+    },
+    "00b48bea08153af8": {
+      "date": "2026-12-30",
+      "title": "organicmaps / organicmaps",
+      "source": "github",
+      "url": "https://github.com/organicmaps/organicmaps"
+    },
+    "b57d21ba63708322": {
+      "date": "2026-12-30",
+      "title": "pengchujin / aerial-tv",
+      "source": "github",
+      "url": "https://github.com/pengchujin/aerial-tv"
+    },
+    "a155bfb7fc37eef7": {
+      "date": "2026-12-30",
+      "title": "CarGuo / gsy_github_app_flutter",
+      "source": "github",
+      "url": "https://github.com/CarGuo/gsy_github_app_flutter"
+    },
+    "ad20aecace452352": {
+      "date": "2026-12-30",
+      "title": "Difegue / LANraragi",
+      "source": "github",
+      "url": "https://github.com/Difegue/LANraragi"
+    },
+    "38652f38bc7ee6e7": {
+      "date": "2026-12-30",
+      "title": "codedogQBY / ReadAny",
+      "source": "github",
+      "url": "https://github.com/codedogQBY/ReadAny"
+    },
+    "659308e30133ced7": {
+      "date": "2026-12-30",
+      "title": "lnreader / lnreader",
+      "source": "github",
+      "url": "https://github.com/lnreader/lnreader"
+    },
+    "ed2454d8c1277963": {
+      "date": "2026-12-30",
+      "title": "amicalhq / amical",
+      "source": "github",
+      "url": "https://github.com/amicalhq/amical"
+    },
+    "7bd97ecf3df82bef": {
+      "date": "2026-12-30",
+      "title": "Taiizor / Sucrose",
+      "source": "github",
+      "url": "https://github.com/Taiizor/Sucrose"
+    },
+    "66bcf352206f4ec8": {
+      "date": "2026-12-30",
+      "title": "Mahmud0808 / TeleDrive",
+      "source": "github",
+      "url": "https://github.com/Mahmud0808/TeleDrive"
     }
   }
 }
