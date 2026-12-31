@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T02:59:35.385280",
+  "last_updated": "2026-12-31T03:01:19.420613",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -1535,6 +1535,126 @@
       "title": "Mahmud0808 / TeleDrive",
       "source": "github",
       "url": "https://github.com/Mahmud0808/TeleDrive"
+    },
+    "6afd3da937307a72": {
+      "date": "2026-12-31",
+      "title": "Bloodmotion",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/bloodmotion"
+    },
+    "888991909939fe17": {
+      "date": "2026-12-31",
+      "title": "Remote for Aware Sessions",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/aware-10"
+    },
+    "5365f691c2758376": {
+      "date": "2026-12-31",
+      "title": "YapShelf",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/yapshelf"
+    },
+    "5ea77293c17838db": {
+      "date": "2026-12-31",
+      "title": "Left on README",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/left-on-readme"
+    },
+    "4c266752fd8549e8": {
+      "date": "2026-12-31",
+      "title": "GitHub Copilot Automations for JetBrains",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/github-copilot"
+    },
+    "93c974cce82e96b6": {
+      "date": "2026-12-31",
+      "title": "Anvil",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/anvil-9"
+    },
+    "c6cbc406c2b44563": {
+      "date": "2026-12-31",
+      "title": "Wislet",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/wislet"
+    },
+    "7d6b1c89624294f5": {
+      "date": "2026-12-31",
+      "title": "workflou",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/workflou"
+    },
+    "71917fa0247c0d70": {
+      "date": "2026-12-31",
+      "title": "Ideogram Canvas",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/ideogram"
+    },
+    "d76276c739583412": {
+      "date": "2026-12-31",
+      "title": "TapeREC - Cassette Memo",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/taperec-cassette-memo"
+    },
+    "75a944068045ae29": {
+      "date": "2026-12-31",
+      "title": "hsliuping / TradingAgents-CN",
+      "source": "github",
+      "url": "https://github.com/hsliuping/TradingAgents-CN"
+    },
+    "a74e6f8ad10e0fc9": {
+      "date": "2026-12-31",
+      "title": "Likely7 / Veyra-NRVideo",
+      "source": "github",
+      "url": "https://github.com/Likely7/Veyra-NRVideo"
+    },
+    "5df47c0a6c50ee4b": {
+      "date": "2026-12-31",
+      "title": "namidaco / namida",
+      "source": "github",
+      "url": "https://github.com/namidaco/namida"
+    },
+    "55fa4ff571cbf337": {
+      "date": "2026-12-31",
+      "title": "PixelPlayerHQ / PixelPlayer",
+      "source": "github",
+      "url": "https://github.com/PixelPlayerHQ/PixelPlayer"
+    },
+    "811c2631f8493a15": {
+      "date": "2026-12-31",
+      "title": "wikimedia / apps-android-wikipedia",
+      "source": "github",
+      "url": "https://github.com/wikimedia/apps-android-wikipedia"
+    },
+    "864d6eecfb6f6d36": {
+      "date": "2026-12-31",
+      "title": "Apps2Samsung / Apps2Samsung",
+      "source": "github",
+      "url": "https://github.com/Apps2Samsung/Apps2Samsung"
+    },
+    "226bdadc09085783": {
+      "date": "2026-12-31",
+      "title": "anonfaded / FadCam",
+      "source": "github",
+      "url": "https://github.com/anonfaded/FadCam"
+    },
+    "3613d770028f17d8": {
+      "date": "2026-12-31",
+      "title": "Geocld / XStreaming",
+      "source": "github",
+      "url": "https://github.com/Geocld/XStreaming"
+    },
+    "bbf6170839874666": {
+      "date": "2026-12-31",
+      "title": "bradharding / doomretro",
+      "source": "github",
+      "url": "https://github.com/bradharding/doomretro"
+    },
+    "0e00afbbe4fdf60a": {
+      "date": "2026-12-31",
+      "title": "Matteo842 / SaveState",
+      "source": "github",
+      "url": "https://github.com/Matteo842/SaveState"
     }
   }
 }
