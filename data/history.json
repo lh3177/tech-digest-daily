@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-31T03:01:19.420613",
+  "last_updated": "2027-01-01T03:11:38.598389",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -1655,6 +1655,108 @@
       "title": "Matteo842 / SaveState",
       "source": "github",
       "url": "https://github.com/Matteo842/SaveState"
+    },
+    "b58ffa21d36583e5": {
+      "date": "2027-01-01",
+      "title": "Firecrawl People Search",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl"
+    },
+    "039b1297dbd0b9b9": {
+      "date": "2027-01-01",
+      "title": "ActionMeshV2 by Meta",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/meta"
+    },
+    "91702cafe55039f4": {
+      "date": "2027-01-01",
+      "title": "blood-dav",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/blood-dav"
+    },
+    "ce8620f2b3648316": {
+      "date": "2027-01-01",
+      "title": "Notion Custom Blocks",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/notion"
+    },
+    "7cb5ac7e32e4fc46": {
+      "date": "2027-01-01",
+      "title": "Unsloth Creative Studio",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/unsloth"
+    },
+    "610fdb9f2b9a884a": {
+      "date": "2027-01-01",
+      "title": "0security",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/0security"
+    },
+    "85d045aa866395a9": {
+      "date": "2027-01-01",
+      "title": "Tesser",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/tesser-2"
+    },
+    "227da8d41e9e167b": {
+      "date": "2027-01-01",
+      "title": "AI USB Hub",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/ai-usb-hub"
+    },
+    "cfd4d1e0f741bfc7": {
+      "date": "2027-01-01",
+      "title": "The-Mochy-Projects / Mochy-Music",
+      "source": "github",
+      "url": "https://github.com/The-Mochy-Projects/Mochy-Music"
+    },
+    "11e565327ab5b9bc": {
+      "date": "2027-01-01",
+      "title": "OuterTune / OuterTune",
+      "source": "github",
+      "url": "https://github.com/OuterTune/OuterTune"
+    },
+    "59d4b9f467036b08": {
+      "date": "2027-01-01",
+      "title": "RetroMusicPlayer / RetroMusicPlayer",
+      "source": "github",
+      "url": "https://github.com/RetroMusicPlayer/RetroMusicPlayer"
+    },
+    "9713ede4f4dee192": {
+      "date": "2027-01-01",
+      "title": "keymapperorg / KeyMapper",
+      "source": "github",
+      "url": "https://github.com/keymapperorg/KeyMapper"
+    },
+    "6f4979f7bc007e12": {
+      "date": "2027-01-01",
+      "title": "QuantumBadger / RedReader",
+      "source": "github",
+      "url": "https://github.com/QuantumBadger/RedReader"
+    },
+    "e6ee92627034ca36": {
+      "date": "2027-01-01",
+      "title": "yjeanrenaud / yj_nearbyglasses",
+      "source": "github",
+      "url": "https://github.com/yjeanrenaud/yj_nearbyglasses"
+    },
+    "452b1ee819c1f4fc": {
+      "date": "2027-01-01",
+      "title": "tpcstld / 2048",
+      "source": "github",
+      "url": "https://github.com/tpcstld/2048"
+    },
+    "0d4518a20a654300": {
+      "date": "2027-01-01",
+      "title": "lexica / lexica",
+      "source": "github",
+      "url": "https://github.com/lexica/lexica"
+    },
+    "323c6f7f57cf1c00": {
+      "date": "2027-01-01",
+      "title": "CS-LX / CPURacer",
+      "source": "github",
+      "url": "https://github.com/CS-LX/CPURacer"
     }
   }
 }
