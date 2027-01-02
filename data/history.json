@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T03:11:38.598389",
+  "last_updated": "2027-01-02T02:54:31.015538",
   "sent_items": {
     "5561e2b5ffaef2cd": {
       "date": "2026-12-20",
@@ -1757,6 +1757,114 @@
       "title": "CS-LX / CPURacer",
       "source": "github",
       "url": "https://github.com/CS-LX/CPURacer"
+    },
+    "74b69fbf66e0ffec": {
+      "date": "2027-01-02",
+      "title": "Metal",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/metal-3"
+    },
+    "da6453beefb6bcbf": {
+      "date": "2027-01-02",
+      "title": "Lucebox",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/lucebox"
+    },
+    "752f73d81e8d5288": {
+      "date": "2027-01-02",
+      "title": "Kelvin",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/kelvin-2"
+    },
+    "fc0259b7f4f42054": {
+      "date": "2027-01-02",
+      "title": "Convoza",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/convoza-2"
+    },
+    "515d32235f3d3c93": {
+      "date": "2027-01-02",
+      "title": "Hum",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/hum-9"
+    },
+    "febaa9bea9282664": {
+      "date": "2027-01-02",
+      "title": "Sturdy",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/sturdy-2"
+    },
+    "75ca4c1d90ffe0a3": {
+      "date": "2027-01-02",
+      "title": "Blober.io",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/blober-io"
+    },
+    "6faadcfe348b0bb1": {
+      "date": "2027-01-02",
+      "title": "ZipTwig",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/ziptwig"
+    },
+    "5e725d5169fe90da": {
+      "date": "2027-01-02",
+      "title": "DevRevenue",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/devrevenue"
+    },
+    "6030b90e20b2d1ae": {
+      "date": "2027-01-02",
+      "title": "HuhDept / WinRust",
+      "source": "github",
+      "url": "https://github.com/HuhDept/WinRust"
+    },
+    "3132dcf3afe03bd8": {
+      "date": "2027-01-02",
+      "title": "LewisOrton / tailremote",
+      "source": "github",
+      "url": "https://github.com/LewisOrton/tailremote"
+    },
+    "c6e868e97bf072bd": {
+      "date": "2027-01-02",
+      "title": "hrydgard / ppsspp",
+      "source": "github",
+      "url": "https://github.com/hrydgard/ppsspp"
+    },
+    "ff9666c5c0b0db51": {
+      "date": "2027-01-02",
+      "title": "OpenCoworkAI / open-codesign",
+      "source": "github",
+      "url": "https://github.com/OpenCoworkAI/open-codesign"
+    },
+    "6dd04b6cf3a5b405": {
+      "date": "2027-01-02",
+      "title": "harry0703 / MangoDisk",
+      "source": "github",
+      "url": "https://github.com/harry0703/MangoDisk"
+    },
+    "bd53ad1fe1ccc35c": {
+      "date": "2027-01-02",
+      "title": "margbug01 / MyDouyin",
+      "source": "github",
+      "url": "https://github.com/margbug01/MyDouyin"
+    },
+    "9bfa26ba5aa86113": {
+      "date": "2027-01-02",
+      "title": "edrlab / thorium-reader",
+      "source": "github",
+      "url": "https://github.com/edrlab/thorium-reader"
+    },
+    "bb46faa8c884d2ee": {
+      "date": "2027-01-02",
+      "title": "martinrotter / rssguard",
+      "source": "github",
+      "url": "https://github.com/martinrotter/rssguard"
+    },
+    "87464ddd0a3924d2": {
+      "date": "2027-01-02",
+      "title": "nekomangaorg / Neko",
+      "source": "github",
+      "url": "https://github.com/nekomangaorg/Neko"
     }
   }
 }
